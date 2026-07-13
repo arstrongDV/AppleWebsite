@@ -12,7 +12,7 @@ import React from 'react'
 import { useGLTF } from '@react-three/drei'
 
 export function Model(props) {
-  const { nodes, materials } = useGLTF('/models/macbook-transformed.glb')
+  const { nodes, materials } = useGLTF(`${import.meta.env.BASE_URL}models/macbook-transformed.glb`)
 
   return (
     <group {...props} dispose={null}>
@@ -39,4 +39,4 @@ export function Model(props) {
   )
 }
 
-useGLTF.preload('/models/macbook-transformed.glb')
+useGLTF.preload(`${import.meta.env.BASE_URL}models/macbook-transformed.glb`)

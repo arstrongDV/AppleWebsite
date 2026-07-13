@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import ProductViewer from './components/ProductViewer'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/all'
+import ShowCase from './components/ShowCase'
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -14,6 +15,7 @@ function App() {
       <Navbar />
       <Hero />
       <ProductViewer />
+      <ShowCase />
     </main>
   )
 }
